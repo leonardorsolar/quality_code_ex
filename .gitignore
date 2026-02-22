@@ -1,0 +1,20 @@
+# Ignorar a pasta de dependências
+node_modules/
+
+# Ignorar arquivos compilados em JavaScript
+*.js
+*.js.map
+
+# Ignorar arquivos de build do TypeScript
+dist/
+build/
+
+# Ignorar arquivos de logs
+*.log
+
+# Ignorar arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar o arquivo de configurações do editor
+.vscode/
